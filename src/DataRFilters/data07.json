@@ -1,0 +1,31 @@
+[{
+    "name": "快速适应",
+    "value": 95,
+    "category": "进取"
+  },
+  {
+    "name": "独立学习",
+    "value": 95,
+    "category": "进取"
+  },
+  {
+    "name": "自检防患",
+    "value": 80,
+    "category": "平衡"
+  },
+  {
+    "name": "交流对接",
+    "value": 65,
+    "category": "稳健"
+  },
+  {
+    "name": "加班抗压",
+    "value": 65,
+    "category": "稳健"
+  },
+  {
+    "name": "出差变通",
+    "value": 50,
+    "category": "谨慎"
+  }
+]

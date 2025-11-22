@@ -1,0 +1,264 @@
+.liquid {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  > p {
+    position: absolute;
+    bottom: -25px;
+    margin-bottom: 0em;
+    width: 100%;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 0 1px 2px #fff;
+  }
+  .contrast {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    // filter: contrast(1);
+  }
+  .blackHole {
+    width: 400px;
+    height: 400px;
+    filter: blur(1px);
+    margin: auto;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0px;
+    z-index: -1;
+  }
+  .blackHole::before {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #578af0;
+    border-radius: 41% 39% 43% 57%;
+    box-shadow: -3px -1px 0 15px #578af0, 0px 3px 0 18px #578af0;
+    transform: rotate(426deg);
+    animation: rotate 20s linear infinite, radius 20s linear infinite;
+  }
+  .blackHole::after {
+    content: '';
+    position: absolute;
+    background: black;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+  }
+  .lithium {
+    position: absolute;
+    z-index: -1;
+    bottom: calc(-100px - 50%);
+    left: 0;
+    right: 0;
+    margin: auto;
+    background-color: #578af0;
+    width: 80px;
+    height: 50px;
+    border-radius: 45% 43% 48% 44%;
+    filter: blur(1px);
+    animation: radius 8s linear infinite;
+    transform: rotate(-1deg);
+  }
+  .lithium::after {
+    content: '';
+    border-radius: 45% 43% 48% 44%;
+    position: absolute;
+    background-color: #578af0;
+    width: 80px;
+    height: 50px;
+    bottom: -0px;
+    left: -25px;
+    animation: radius 7s linear infinite;
+    animation-delay: 2s;
+  }
+  .lithium::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 0;
+    animation: lithium1 7s forwards infinite, radius 20s linear infinite;
+  }
+  .lithium i:nth-child(1)::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 10px;
+    animation: lithium1 4s forwards infinite, radius 10s linear infinite;
+  }
+  .lithium i:nth-child(1)::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 30px;
+    transform: scale(0.8);
+    animation: lithium1 5s forwards infinite, radius 10s linear infinite;
+    animation-delay: 1s;
+  }
+  .lithium i:nth-child(2)::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 20px;
+    animation: lithium1 6s forwards infinite, radius 10s linear infinite;
+    animation-delay: 2s;
+  }
+  .lithium i:nth-child(2)::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: -20px;
+    transform: scale(0.9);
+    animation: lithium2 7s forwards infinite, radius 10s linear infinite;
+    animation-delay: 3s;
+  }
+  .lithium i:nth-child(3)::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 35px;
+    animation: lithium3 3s forwards infinite, radius 10s linear infinite;
+    animation-delay: 4s;
+  }
+  .lithium i:nth-child(3)::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: -20px;
+    transform: scale(1.1);
+    animation: lithium3 5s forwards infinite, radius 6s linear infinite;
+    animation-delay: 5s;
+  }
+  .lithium i:nth-child(4)::before {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: 45px;
+    animation: lithium4 9s forwards infinite, radius 10s linear infinite;
+    animation-delay: 5s;
+  }
+  .lithium i:nth-child(4)::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    filter: blur(1px);
+    bottom: 0;
+    left: -20px;
+    transform: scale(1.1);
+    animation: lithium4 9s forwards infinite, radius 6s linear infinite;
+    animation-delay: 6s;
+  }
+  @keyframes lithium1 {
+    0% {
+      box-shadow: 20px -3vh 0 10px #578af0;
+    }
+    100% {
+      border-radius: 45% 43% 48% 44%;
+      box-shadow: 40px -43vh 0 20px #578af0;
+      transform: scale(1);
+    }
+  }
+  @keyframes lithium2 {
+    0% {
+      box-shadow: 10px -5vh 0 10px #578af0;
+    }
+    100% {
+      box-shadow: 20px -45vh 0 20px #578af0;
+    }
+  }
+  @keyframes lithium3 {
+    0% {
+      box-shadow: 9px -7vh 0 6px #578af0;
+    }
+    100% {
+      box-shadow: 14px -45vh 0 15px #578af0;
+    }
+  }
+  @keyframes lithium4 {
+    0% {
+      box-shadow: 9px -7vh 0 7px #578af0;
+    }
+    100% {
+      box-shadow: 14px -45vh 0 14px #578af0;
+    }
+  }
+  @keyframes rotate {
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes radius {
+    0% {
+      border-radius: 41% 39% 43% 57%;
+    }
+    15% {
+      border-radius: 50% 39% 48% 45%;
+    }
+    25% {
+      border-radius: 45% 30% 39% 45%;
+    }
+    50% {
+      border-radius: 45% 55% 28% 44%;
+    }
+    80% {
+      border-radius: 73% 27% 28% 26%;
+    }
+    100% {
+      border-radius: 41% 39% 43% 57%;
+    }
+  }
+  @keyframes reset {
+    99% {
+      opacity: 0;
+      z-index: -1;
+      pointer-events: none;
+    }
+    to {
+      opacity: 1;
+      z-index: 1;
+      pointer-events: inherit;
+    }
+  }
+}

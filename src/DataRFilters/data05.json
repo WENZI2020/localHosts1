@@ -1,0 +1,49 @@
+[{
+  "name": "{#了解}和会{#应用}{>ES6}和{>CommonJs}的模块化编程",
+  "value": 0
+}, {
+  "name": "{#理解}{_JS类与对象}, {_原型及其链}, {_闭包原理}",
+  "value": 1
+}, {
+  "name": "{_Ajax原生请求}, 包括{>JQuery}, {>axios}的HTTP库",
+  "value": 2
+}, {
+  "name": "会{#自定义}以数据展示的{>ECharts}可视化图表",
+  "value": 3
+}, {
+  "name": "会{#使用}{>art-template}插值式的模板渲染语法",
+  "value": 4
+}, {
+  "name": "{_@vue/cli框架}, 全家桶：{>VueRouter}, {>Vuex}",
+  "value": 5
+}, {
+  "name": "会{#使用}{_微信小程序框架}组件和API, {>Mobx}",
+  "value": 6
+}, {
+  "name": "会{#使用}基于{>Vue}的{>uni-app}的{_十端发布框架}",
+  "value": 7
+}, {
+  "name": "{_create-react-app框架}, {>ReactRouterDom}",
+  "value": 8
+}, {
+  "name": "{>Express}, {>Koa2}的{_Node.js框架}对接{>Mysql}",
+  "value": 9
+}, {
+  "name": "会{#兼容}基本的{_IE浏览器8版本}的PC网页",
+  "value": 10
+}, {
+  "name": "{#利用}{>gitee}, {>github}提交推送项目和合并分支",
+  "value": 11
+}, {
+  "name": "{_@ynet/ynet-cli框架}发布mPaaS/SOFA应用包, {>Umi}",
+  "value": 12
+}, {
+  "name": "会{#使用}{_微信公众号}和{_支付宝生活号}H5的{>*JSBridge}API",
+  "value": 13
+}, {
+  "name": "{>VantWeapp},{>AntdMobile},{>UniUi},{>MandMobile},{>ImmsMobile}",
+  "value": 14
+}, {
+  "name": "{>Vant},{>AntDesign},{>Bootstrap},{>Element},{>NgfeDesign}",
+  "value": 15
+}]

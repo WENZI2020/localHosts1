@@ -1,0 +1,198 @@
+.div {
+  .spin {
+    height: 100vh !important;
+    max-height: 100vh !important;
+  }
+  .row1 {
+    margin-bottom: 10px;
+    .col1 {
+      .card1 {
+        margin-bottom: 10px;
+        overflow: hidden;
+      }
+      .card2 {
+        margin-bottom: 10px;
+        overflow: hidden;
+        > div:last-child {
+          flex-wrap: nowrap;
+        }
+        .card2_grid1 {
+          padding: 12px;
+          text-align: center;
+          white-space: nowrap;
+        }
+        .card2_grid2 {
+          padding: 3px 12px;
+          text-align: left;
+          white-space: nowrap;
+          width: 100%;
+          position: relative;
+          > span {
+            margin: 9px 0px;
+          }
+          > div:last-child {
+            display: inline;
+            z-index: 1;
+            position: absolute;
+            left: 158px;
+            top: 50%;
+            transform: translate(0, -50%);
+          }
+        }
+        &:last-child {
+          margin-bottom: 0px;
+          > div:last-child {
+            flex-wrap: wrap;
+          }
+        }
+      }
+    }
+    .col2 {
+      .card1 > div {
+        padding: 0;
+        display: flex;
+        overflow: hidden;
+        > div:first-child {
+          width: 66.67%;
+          flex-shrink: 0;
+        }
+        .express {
+          height: 484.28px;
+          padding: 20px;
+          font-size: 24px;
+          font-weight: 100;
+          text-indent: 2em;
+          line-height: normal;
+          word-break: break-all;
+          white-space: pre-wrap; //说明文本自动换行
+          background-image: linear-gradient(45deg, #2888ff, #ee5d55, #f5a623);
+          background-clip: text;
+          -moz-background-clip: text;
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          @keyframes blink {
+            0%,
+            100% {
+              opacity: 0;
+            }
+            50% {
+              opacity: 1;
+            }
+          }
+          .expressEnd {
+            transform: rotate(90deg);
+            animation: blink 1s ease infinite;
+          }
+        }
+        .wordCloud,
+        .scatter,
+        .treemap {
+          height: 484.28px;
+        }
+        .tabs {
+          position: relative;
+          z-index: 10;
+          width: 100%;
+          background-color: #fff;
+          > div:nth-child(1) {
+            flex: 1;
+          }
+          > div:nth-child(2) {
+            flex: 0;
+          }
+        }
+        .divOthr {
+          position: absolute;
+          left: 0;
+          bottom: 0;
+          z-index: 11;
+          width: 100%;
+          padding: 10px 16px;
+          color: #fff;
+          background-color: rgba(0, 0, 0, 0.45);
+          border-top: 1px solid #f0f0f0;
+        }
+      }
+    }
+  }
+  .row2 {
+    margin-bottom: 10px;
+    .col1 {
+      .area {
+        height: auto;
+      }
+    }
+  }
+  .alert {
+    margin-bottom: 10px;
+    .areaMap,
+    .gauge,
+    .calendar {
+      display: inline-block;
+      width: 50%;
+      height: 400px;
+      background-color: rgba(239, 243, 255, 1);
+      vertical-align: middle;
+    }
+    .calendar {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      > div {
+        width: 400px;
+        max-width: 100%;
+        border: 1px solid #f0f0f0;
+      }
+    }
+    .alertActs {
+      display: flex;
+      align-items: flex-start;
+      justify-content: flex-end;
+      > span {
+        word-break: break-all;
+        writing-mode: vertical-lr;
+        -webkit-writing-mode: vertical-lr;
+        -ms-writing-mode: tb-lr;
+      }
+    }
+  }
+  .space {
+    width: 100%;
+    background-color: #ccc;
+    margin-bottom: 10px;
+    > div > div {
+      position: relative;
+      border-left: 20px solid #333;
+      border-right: 20px solid #333;
+    }
+  }
+  .divider {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+.cssTwoDTag {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  perspective: 250px;
+  -webkit-perspective: 250px;
+  > img {
+    width: 250px;
+    height: auto;
+    transform-style: preserve-3d;
+    transform: rotateX(45deg);
+    -webkit-transform: rotateX(45deg);
+  }
+}
+.popoverCnt {
+  margin-right: 2px;
+}
+:global(.ant-carousel .slick-track) {
+  height: 100% !important;
+}
+:global(.ant-tabs .ngfed-tabs-card-rect-white),
+:global(.ant-tabs .ngfed-tabs-card-rect-grey),
+:global(.ant-tabs .ant-tabs-tab) {
+  width: 100%;
+}

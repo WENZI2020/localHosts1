@@ -1,0 +1,202 @@
+.div {
+  .spin {
+    height: 100vh !important;
+    max-height: 100vh !important;
+  }
+  .anchor {
+    float: right;
+    width: 160px;
+    padding-right: 18px;
+    background-color: transparent;
+  }
+  .divMain {
+    padding-right: 188px;
+    .row1 {
+      margin-bottom: 10px;
+      margin-right: -188px;
+      .col1 {
+        .autoComplete {
+          width: 100%;
+        }
+      }
+      .col2 {
+        .radio_group .radio_button {
+          white-space: nowrap;
+          .divPart {
+            margin-left: 4px;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            vertical-align: middle;
+            > span {
+              font-size: 10px;
+              margin-top: -0.3em;
+            }
+          }
+        }
+      }
+    }
+    .collapse {
+      margin-right: -188px;
+      .list .list_item {
+        text-align: center;
+        white-space: nowrap;
+        padding-left: 32px;
+        padding-right: 0;
+        margin-bottom: 0;
+        .card {
+          background-color: #fff;
+          background-position: center top;
+          background-size: contain;
+          background-repeat: no-repeat;
+          > div {
+            text-align: left;
+            white-space: nowrap;
+            position: relative;
+            width: 240px;
+            height: 320px;
+            overflow: hidden;
+            div:nth-child(1) {
+              transform-origin: right bottom;
+              transform: translate(-20px, -18px) rotate(-45deg);
+              position: absolute;
+              top: 0;
+              left: 0;
+              z-index: 2;
+              width: 72.12px;
+              height: 18.03px;
+              font-weight: 500;
+              color: #fff;
+              font-size: 12px;
+              line-height: 18.03px;
+              text-align: center;
+              background: #ff4d4f;
+              overflow: hidden;
+              text-overflow: clip;
+            }
+            div:nth-child(2) {
+              text-align: right;
+              position: absolute;
+              top: 0;
+              right: 0;
+              z-index: 1;
+              width: 100%;
+              word-break: break-all;
+              white-space: pre-wrap;
+              > span {
+                margin-top: 8px;
+              }
+            }
+            div:nth-child(3) {
+              margin-top: 86px;
+              overflow-y: hidden;
+              overflow-x: scroll;
+              > img,
+              > i {
+                margin-right: 12px;
+                width: 40px;
+                height: 40px;
+                display: inline-block;
+                vertical-align: middle;
+              }
+              .zoomIt {
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%) scale(6);
+                z-index: 3;
+              }
+              &::-webkit-scrollbar {
+                width: 0;
+                height: 0;
+                color: transparent;
+              }
+            }
+            div:nth-child(4) {
+              margin-bottom: 50.63px;
+              > span {
+                width: 50%;
+                display: inline-block;
+              }
+              span p:first-child {
+                font-size: 24px;
+                font-weight: 100;
+                overflow: hidden;
+                text-overflow: clip;
+                color: #ff4d4f;
+                margin-bottom: 0em;
+              }
+              span p:last-child {
+                font-size: 12px;
+                font-weight: 700;
+                overflow: hidden;
+                text-overflow: clip;
+                color: rgba(0, 0, 0, 0.45);
+                margin-bottom: 0em;
+              }
+            }
+            div:nth-child(5) {
+              height: 74.83px;
+              margin: 0 -12px -12px;
+              padding: 0 12px 12px;
+              border-bottom: 1px solid #ccc;
+              background: linear-gradient(
+                180deg,
+                rgba(0, 0, 0, 0) 0%,
+                rgba(0, 0, 0, 0.15) 100%
+              );
+              > p:first-child {
+                font-size: 16px;
+                font-weight: 500;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                color: rgba(0, 0, 0, 0.85);
+                margin-bottom: 0em;
+              }
+              > p:last-child {
+                font-size: 12px;
+                font-weight: 400;
+                word-break: break-all;
+                white-space: pre-wrap;
+                color: rgba(0, 0, 0, 0.45);
+                margin-bottom: 0em;
+              }
+            }
+          }
+        }
+      }
+    }
+    .pagination {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      margin-right: -188px;
+    }
+  }
+}
+.divOpts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  > div {
+    > img,
+    > p {
+      display: inline-block;
+      width: 21px;
+      height: 21px;
+      margin-right: 10px;
+      margin-bottom: 0em;
+      color: rgba(0, 0, 0, 0.45);
+      font-size: 16px;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: top;
+    }
+  }
+}
+:global(.ant-radio-group .ant-radio-button-wrapper) {
+  margin-right: 10px;
+}
+:global(.ant-collapse .ant-collapse-header-text > div) {
+  margin-top: 12px !important;
+  z-index: -1;
+}

@@ -1,0 +1,97 @@
+.div {
+  .spin {
+    height: 100vh !important;
+    max-height: 100vh !important;
+  }
+  .anchor {
+    float: right;
+    width: 160px;
+    padding-right: 18px;
+    background-color: transparent;
+  }
+  .divMain {
+    padding-right: 188px;
+    .row1 {
+      margin-bottom: 10px;
+      margin-right: -188px;
+      .col1 {
+        .autoComplete {
+          width: 100%;
+        }
+      }
+      .col2 {
+        .radio_group .radio_button {
+          white-space: nowrap;
+          .divPart {
+            margin-left: 4px;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            vertical-align: middle;
+            > span {
+              font-size: 10px;
+              margin-top: -0.3em;
+            }
+          }
+        }
+      }
+    }
+    .collapse {
+      margin-right: -188px;
+      .proTable_main {
+        text-align: center;
+        white-space: nowrap;
+        padding: 8px 16px;
+        margin-bottom: 0;
+        border: 1px solid #d9d9d9;
+        border-radius: 2px;
+      }
+      .list .list_item {
+        text-align: left;
+        white-space: nowrap;
+        padding-left: 32px;
+        > i {
+          font-style: normal;
+          width: 136px;
+          max-width: 136px;
+        }
+        > div h4 {
+          overflow: hidden;
+          text-overflow: ellipsis;
+        }
+      }
+    }
+    .pagination {
+      margin-top: 10px;
+      margin-bottom: 10px;
+      margin-right: -188px;
+    }
+  }
+}
+.divOpts {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  > div {
+    > img,
+    > p {
+      display: inline-block;
+      width: 21px;
+      height: 21px;
+      margin-right: 10px;
+      margin-bottom: 0em;
+      color: rgba(0, 0, 0, 0.45);
+      font-size: 16px;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: top;
+    }
+  }
+}
+:global(.ant-radio-group .ant-radio-button-wrapper) {
+  margin-right: 10px;
+}
+:global(.ant-collapse .ant-collapse-header-text > div) {
+  margin-top: 12px !important;
+  z-index: -1;
+}

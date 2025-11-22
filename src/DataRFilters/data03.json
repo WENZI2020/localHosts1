@@ -1,0 +1,145 @@
+[{
+    "name": "Visual Studio Code",
+    "X": 1.5,
+    "Y": 6,
+    "value": 3
+  },
+  {
+    "name": "HBuilderX",
+    "X": 2,
+    "Y": 5,
+    "value": 13
+  },
+  {
+    "name": "Dreamweaver",
+    "X": 7,
+    "Y": 3.6,
+    "value": 16
+  },
+  {
+    "name": "WebStorm",
+    "X": 5,
+    "Y": 5,
+    "value": 16
+  },
+  {
+    "name": "Sublime Text",
+    "X": 2,
+    "Y": 1,
+    "value": 19
+  },
+  {
+    "name": "ATOM",
+    "X": 7,
+    "Y": 2,
+    "value": 90
+  },
+  {
+    "name": "TortoiseSVN",
+    "X": 7.4,
+    "Y": 1.5,
+    "value": 30
+  },
+  {
+    "name": "CLI",
+    "X": 1,
+    "Y": 1,
+    "value": 34
+  },
+  {
+    "name": "Notepad++",
+    "X": 7,
+    "Y": 5,
+    "value": 46
+  },
+  {
+    "name": "Office",
+    "X": 3.4,
+    "Y": 2.3,
+    "value": 49
+  },
+  {
+    "name": "Navicat",
+    "X": 0.5,
+    "Y": 6.5,
+    "value": 51
+  },
+  {
+    "name": "phpMyAdmin",
+    "X": 2.5,
+    "Y": 5,
+    "value": 51
+  },
+  {
+    "name": "Photoshop",
+    "X": 1,
+    "Y": 5,
+    "value": 53
+  },
+  {
+    "name": "POSTMAN",
+    "X": 6,
+    "Y": 5,
+    "value": 57
+  },
+  {
+    "name": "JMeter",
+    "X": 2,
+    "Y": 3,
+    "value": 57
+  },
+  {
+    "name": "LoadRunner",
+    "X": 3,
+    "Y": 4.6,
+    "value": 65
+  },
+  {
+    "name": "Badboy",
+    "X": 6,
+    "Y": 7,
+    "value": 68
+  },
+  {
+    "name": "Fiddler",
+    "X": 5,
+    "Y": 3.4,
+    "value": 68
+  },
+  {
+    "name": "FileZilla",
+    "X": 5,
+    "Y": 2,
+    "value": 69
+  },
+  {
+    "name": "FLASHFXP",
+    "X": 2,
+    "Y": 7,
+    "value": 78
+  },
+  {
+    "name": "Xmind",
+    "X": 4.4,
+    "Y": 5,
+    "value": 45
+  },
+  {
+    "name": "GitHub",
+    "X": 3.4,
+    "Y": 7,
+    "value": 29
+  },
+  {
+    "name": "gitee",
+    "X": 3,
+    "Y": 1,
+    "value": 94
+  },
+  {
+    "name": "GitLab",
+    "X": 6,
+    "Y": 3,
+    "value": 99
+  }
+]

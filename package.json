@@ -1,0 +1,76 @@
+{
+  "name": "localhost",
+  "version": "1.0.2",
+  "description": "A hostname that refers to the current computer, used to access network services running on the host via the loopback interface (IP address 127.0.0.1).",
+  "author": "czw <cengzw@belink.com>",
+  "private": true,
+  "scripts": {
+    "start": "umi dev",
+    "build": "umi build",
+    "test": "umi test",
+    "test:coverage": "umi test --coverage",
+    "lint": "eslint {src,mock,tests}/**/*.{ts,tsx} --fix",
+    "prettier": "prettier --write '**/*.{js,jsx,tsx,ts,less,md,json}'",
+    "precommit": "lint-staged",
+    "prebuild": "rimraf .umi .umi-production dist"
+  },
+  "dependencies": {
+    "@ant-design/pro-layout": "^5.0.12",
+    "@ant-design/pro-utils": "^2.14.12",
+    "@ngfed/charts": "^1.0.0",
+    "@ngfed/fb-business": "^1.0.27",
+    "@ngfed/fc-components": "^1.8.7",
+    "@ngfed/fc-components-pro": "^1.0.4",
+    "@ngfed/icons-svg": "^1.0.2",
+    "@ngfed/icons-tpl": "^1.0.2",
+    "antd": "^4.24.16",
+    "dva": "^2.6.0-beta.6",
+    "ngfend": "^1.0.2",
+    "react": "^16.8.6",
+    "react-dom": "^16.8.6",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^23.3.12",
+    "@types/jquery": "^3.5.30",
+    "@types/mini-css-extract-plugin": "^2.5.1",
+    "@types/react": "^16.7.18",
+    "@types/react-dom": "^16.0.11",
+    "@types/react-test-renderer": "^16.0.3",
+    "@types/terser-webpack-plugin": "^4.2.2",
+    "ali-oss": "^6.17.1",
+    "babel-eslint": "^9.0.0",
+    "eslint": "^5.4.0",
+    "eslint-config-umi": "^1.4.0",
+    "eslint-plugin-flowtype": "^2.50.0",
+    "eslint-plugin-import": "^2.14.0",
+    "eslint-plugin-jsx-a11y": "^5.1.1",
+    "eslint-plugin-react": "^7.11.1",
+    "husky": "^0.14.3",
+    "js-cookie": "^2.2.1",
+    "lint-staged": "^7.2.2",
+    "mini-css-extract-plugin": "^2.9.4",
+    "qrcodejs2": "0.0.2",
+    "qs": "^6.9.4",
+    "react-test-renderer": "^16.7.0",
+    "rimraf": "^3.0.2",
+    "terser-webpack-plugin": "^4.2.3",
+    "umi": "^2.9.0",
+    "umi-plugin-react": "^1.8.0",
+    "umi-types": "^0.3.0",
+    "uuid": "^8.3.2"
+  },
+  "lint-staged": {
+    "*.{ts,tsx}": [
+      "eslint --fix",
+      "git add"
+    ],
+    "*.{js,jsx}": [
+      "eslint --fix",
+      "git add"
+    ]
+  },
+  "engines": {
+    "node": ">=8.0.0"
+  }
+}

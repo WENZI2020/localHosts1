@@ -1,0 +1,496 @@
+[{
+    "name": "Vue.js",
+    "value": 1383220000,
+    "category": "asia"
+  },
+  {
+    "name": "React",
+    "value": 1316000000,
+    "category": "asia"
+  },
+  {
+    "name": "ES6",
+    "value": 324982000,
+    "category": "america"
+  },
+  {
+    "name": "CommonJS",
+    "value": 263510000,
+    "category": "asia"
+  },
+  {
+    "name": "Ajax",
+    "value": 207505000,
+    "category": "america"
+  },
+  {
+    "name": "JQuery",
+    "value": 196459000,
+    "category": "asia"
+  },
+  {
+    "name": "axios",
+    "value": 191836000,
+    "category": "africa"
+  },
+  {
+    "name": "ECharts",
+    "value": 162459000,
+    "category": "asia"
+  },
+  {
+    "name": "art-template",
+    "value": 146804372,
+    "category": "europe"
+  },
+  {
+    "name": "vue-router",
+    "value": 126790000,
+    "category": "asia"
+  },
+  {
+    "name": "Vuex",
+    "value": 123518000,
+    "category": "america"
+  },
+  {
+    "name": "MobX",
+    "value": 104345000,
+    "category": "africa"
+  },
+  {
+    "name": "uni-app",
+    "value": 104037000,
+    "category": "asia"
+  },
+  {
+    "name": "react-router-dom",
+    "value": 93013300,
+    "category": "africa"
+  },
+  {
+    "name": "Redux",
+    "value": 92700000,
+    "category": "asia"
+  },
+  {
+    "name": "UmiJS",
+    "value": 82800000,
+    "category": "europe"
+  },
+  {
+    "name": "webpack",
+    "value": 82243000,
+    "category": "africa"
+  },
+  {
+    "name": "HTML5",
+    "value": 80135400,
+    "category": "asia"
+  },
+  {
+    "name": "JavaScript",
+    "value": 79814871,
+    "category": "asia"
+  },
+  {
+    "name": "TypeScript",
+    "value": 68298000,
+    "category": "asia"
+  },
+  {
+    "name": "Sass",
+    "value": 67013000,
+    "category": "europe"
+  },
+  {
+    "name": "less",
+    "value": 65110000,
+    "category": "europe"
+  },
+  {
+    "name": "Canvas",
+    "value": 60599936,
+    "category": "europe"
+  },
+  {
+    "name": "npm",
+    "value": 56878000,
+    "category": "africa"
+  },
+  {
+    "name": "yarn",
+    "value": 55908000,
+    "category": "africa"
+  },
+  {
+    "name": "Prettier",
+    "value": 54836000,
+    "category": "asia"
+  },
+  {
+    "name": "ESLint",
+    "value": 51446201,
+    "category": "asia"
+  },
+  {
+    "name": "JSON",
+    "value": 49224700,
+    "category": "america"
+  },
+  {
+    "name": "BABEL",
+    "value": 48467000,
+    "category": "africa"
+  },
+  {
+    "name": "koa2",
+    "value": 46812000,
+    "category": "europe"
+  },
+  {
+    "name": "Express",
+    "value": 43850000,
+    "category": "america"
+  },
+  {
+    "name": "MySQL",
+    "value": 42541633,
+    "category": "europe"
+  },
+  {
+    "name": "node.js",
+    "value": 42176000,
+    "category": "africa"
+  },
+  {
+    "name": "IE8",
+    "value": 41653000,
+    "category": "africa"
+  },
+  {
+    "name": "git",
+    "value": 41064000,
+    "category": "africa"
+  },
+  {
+    "name": "SVN",
+    "value": 38424000,
+    "category": "europe"
+  },
+  {
+    "name": "mPaaS",
+    "value": 37883543,
+    "category": "asia"
+  },
+  {
+    "name": "SOFAStack",
+    "value": 36541000,
+    "category": "america"
+  },
+  {
+    "name": "miniprogram",
+    "value": 34317500,
+    "category": "africa"
+  },
+  {
+    "name": "NGINX",
+    "value": 33710021,
+    "category": "asia"
+  },
+  {
+    "name": "Vant",
+    "value": 32121000,
+    "category": "asia"
+  },
+  {
+    "name": "Vant Weapp",
+    "value": 32063200,
+    "category": "asia"
+  },
+  {
+    "name": "ynet",
+    "value": 31826018,
+    "category": "america"
+  },
+  {
+    "name": "ali-oss",
+    "value": 31431164,
+    "category": "america"
+  },
+  {
+    "name": "SENSORS Data",
+    "value": 28825709,
+    "category": "asia"
+  },
+  {
+    "name": "Mand Mobile",
+    "value": 28359634,
+    "category": "africa"
+  },
+  {
+    "name": "uni-ui",
+    "value": 28308301,
+    "category": "africa"
+  },
+  {
+    "name": "Bootstrap",
+    "value": 28120000,
+    "category": "asia"
+  },
+  {
+    "name": "Element",
+    "value": 27657145,
+    "category": "asia"
+  },
+  {
+    "name": "Ant Design",
+    "value": 27128530,
+    "category": "africa"
+  },
+  {
+    "name": "Antd Mobile",
+    "value": 24460900,
+    "category": "australia"
+  },
+  {
+    "name": "iconfont",
+    "value": 24213510,
+    "category": "asia"
+  },
+  {
+    "name": "vConsole",
+    "value": 23248044,
+    "category": "africa"
+  },
+  {
+    "name": "Lodash",
+    "value": 22671331,
+    "category": "africa"
+  },
+  {
+    "name": "Moment.js",
+    "value": 22434363,
+    "category": "africa"
+  },
+  {
+    "name": "Font Awesome",
+    "value": 21564000,
+    "category": "africa"
+  },
+  {
+    "name": "Mock.js",
+    "value": 21203000,
+    "category": "asia"
+  },
+  {
+    "name": "NGFE Design",
+    "value": 19760000,
+    "category": "europe"
+  },
+  {
+    "name": "Dva.js",
+    "value": 19632147,
+    "category": "africa"
+  },
+  {
+    "name": "docker",
+    "value": 18907000,
+    "category": "asia"
+  },
+  {
+    "name": "Tomcat",
+    "value": 18875000,
+    "category": "africa"
+  },
+  {
+    "name": "Apache",
+    "value": 18299000,
+    "category": "africa"
+  },
+  {
+    "name": "SQLite",
+    "value": 18191900,
+    "category": "america"
+  },
+  {
+    "name": "SQL Server",
+    "value": 17975800,
+    "category": "asia"
+  },
+  {
+    "name": "IIS",
+    "value": 17121900,
+    "category": "europe"
+  },
+  {
+    "name": "Markdown",
+    "value": 16737700,
+    "category": "america"
+  },
+  {
+    "name": "three.js",
+    "value": 16176133,
+    "category": "america"
+  },
+  {
+    "name": "Imms Mobile",
+    "value": 15933883,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 15626444,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 15256346,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 14965000,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 14542235,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 13291000,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 12131000,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 11553188,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 11356191,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 11299400,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 11239004,
+    "category": "america"
+  },
+  {
+    "name": "",
+    "value": 11145770,
+    "category": "america"
+  },
+  {
+    "name": "",
+    "value": 11079000,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 11078033,
+    "category": "america"
+  },
+  {
+    "name": "",
+    "value": 10783748,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 10653654,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 10578820,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 10341330,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 10114505,
+    "category": "africa"
+  },
+  {
+    "name": "",
+    "value": 10075045,
+    "category": "america"
+  },
+  {
+    "name": "",
+    "value": 10054100,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 10003223,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 9889270,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 9823667,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 9799000,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 9498600,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 8866351,
+    "category": "america"
+  },
+  {
+    "name": "",
+    "value": 8773686,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 8742000,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 8690220,
+    "category": "asia"
+  },
+  {
+    "name": "",
+    "value": 8417700,
+    "category": "europe"
+  },
+  {
+    "name": "",
+    "value": 8151300,
+    "category": "australia"
+  }
+]

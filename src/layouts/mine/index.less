@@ -1,0 +1,125 @@
+.div {
+  .spin {
+    height: 100vh !important;
+    max-height: 100vh !important;
+  }
+  .row1 {
+    margin-bottom: 10px;
+    .col1 {
+      background-color: #fff;
+      background-position: center 10px;
+      background-size: auto calc(100% - 20px);
+      background-repeat: no-repeat;
+    }
+  }
+  .row2 {
+    margin-bottom: 10px;
+    .col1 {
+      .comment {
+        margin-left: 25px;
+        .comment_ul {
+          list-style-type: lower-greek;
+          list-style-position: outside;
+          white-space: nowrap;
+          li span {
+            color: rgba(0, 0, 0, 0.45);
+          }
+        }
+      }
+    }
+    .col2 {
+      display: flex;
+      flex-flow: row nowrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      .radialBar,
+      .radar {
+        width: 0%;
+        height: auto;
+        flex-grow: 1;
+      }
+    }
+  }
+  .divider {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}
+.popoverCnt {
+  margin-right: 2px;
+}
+.rpmPrgrCnt {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-end;
+  > span {
+    height: 88px;
+    word-break: break-all;
+    writing-mode: vertical-lr;
+    -webkit-writing-mode: vertical-lr;
+    -ms-writing-mode: tb-lr;
+  }
+}
+:global(.ant-carousel .slick-slide:first-child > div > div) {
+  overflow: hidden;
+  padding-bottom: 0;
+}
+@media screen {
+  :global(.ant-descriptions .ant-descriptions-title) {
+    padding-top: 1px;
+    margin-bottom: -20px;
+    font-size: 14px !important;
+  }
+  :global(.ant-comment .ant-comment-content-author-name) {
+    padding-left: 40px;
+    color: rgba(0, 0, 0, 0.85);
+    font-weight: 700;
+    font-size: 14px !important;
+    white-space: nowrap;
+  }
+}
+@media screen and (max-width: 1280px) {
+  :global(.ant-descriptions .ant-descriptions-title),
+  :global(.ant-comment .ant-comment-content-author-name) {
+    font-size: 12px !important;
+  }
+}
+:global(.ant-card.phone) {
+  margin-left: -24px;
+  border-right-width: 0px;
+  background: linear-gradient(90deg, #f0f0f0 0%, transparent 100%);
+}
+:global(.ant-card.phone .ant-card-body) {
+  padding-top: 14px !important;
+  padding-bottom: 0 !important;
+}
+:global(.ant-card.phone .ant-card-body p) {
+  padding-top: 1px;
+  margin-bottom: 16px;
+  &:global(.phoneDate) {
+    margin-bottom: 14px;
+  }
+  :global(.phoneTotal) {
+    width: auto;
+    min-width: 0px;
+    color: #999;
+    background-color: #fff;
+  }
+}
+:global(.fb-repayment-progress-sign) {
+  width: 100%;
+  overflow: hidden;
+  align-items: flex-start;
+  justify-content: center;
+}
+:global(.fb-repayment-progress-sign-item) {
+  font-size: 14px !important;
+  margin-right: 0px !important;
+}
+:global(.fb-repayment-progress-sign-title) {
+  width: 42px;
+  margin-left: 3px !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

@@ -1,0 +1,31 @@
+[{
+    "name": "jQuery",
+    "value": 95,
+    "category": "精通"
+  },
+  {
+    "name": "Vue.js",
+    "value": 95,
+    "category": "精通"
+  },
+  {
+    "name": "React",
+    "value": 80,
+    "category": "熟练"
+  },
+  {
+    "name": "MiniProgram",
+    "value": 65,
+    "category": "良好"
+  },
+  {
+    "name": "uni-app",
+    "value": 65,
+    "category": "良好"
+  },
+  {
+    "name": "Umi",
+    "value": 50,
+    "category": "一般"
+  }
+]

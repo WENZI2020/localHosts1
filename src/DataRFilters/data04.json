@@ -1,0 +1,152 @@
+{
+  "name": "root",
+  "children": [{
+      "name": "Menu 菜单",
+      "value": 60
+    },
+    {
+      "name": "Button 按钮",
+      "value": 60
+    },
+    {
+      "name": "Typography 排版",
+      "value": 70
+    },
+    {
+      "name": "Steps 步骤条",
+      "value": 70
+    },
+    {
+      "name": "Dropdown 下拉菜单",
+      "value": 70
+    },
+    {
+      "name": "Breadcrumb 面包屑",
+      "value": 70
+    },
+    {
+      "name": "Tabs 标签页",
+      "value": 70
+    },
+    {
+      "name": "Calendar 日历",
+      "value": 75
+    },
+    {
+      "name": "Card 卡片",
+      "value": 40
+    },
+    {
+      "name": "Carousel 走马灯",
+      "value": 70
+    },
+    {
+      "name": "Image 图片",
+      "value": 70
+    },
+    {
+      "name": "List 列表",
+      "value": 75
+    },
+    {
+      "name": "Table 表格",
+      "value": 75
+    },
+    {
+      "name": "Timeline 时间轴",
+      "value": 75
+    },
+    {
+      "name": "Tree 树形控件",
+      "value": 75
+    },
+    {
+      "name": "Progress 进度条",
+      "value": 75
+    },
+    {
+      "name": "Tooltip 文字提示",
+      "value": 60
+    },
+    {
+      "name": "Popover 气泡卡片",
+      "value": 70
+    },
+    {
+      "name": "Drawer 抽屉",
+      "value": 40
+    },
+    {
+      "name": "Alert 提示",
+      "value": 40
+    },
+    {
+      "name": "Dialog 对话框",
+      "value": 40
+    },
+    {
+      "name": "Message 消息提示",
+      "value": 40
+    },
+    {
+      "name": "Input 输入框",
+      "value": 40
+    },
+    {
+      "name": "Radio 单选框",
+      "value": 40
+    },
+    {
+      "name": "Select 选择器",
+      "value": 40
+    },
+    {
+      "name": "Switch 开关",
+      "value": 40
+    },
+    {
+      "name": "Checkbox 多选框",
+      "value": 40
+    },
+    {
+      "name": "Upload 上传",
+      "value": 70
+    },
+    {
+      "name": "Transfer 穿梭框",
+      "value": 70
+    },
+    {
+      "name": "Cascader 级联选择",
+      "value": 70
+    },
+    {
+      "name": "Pagination 分页",
+      "value": 70
+    },
+    {
+      "name": "Collapse 折叠面板",
+      "value": 70
+    },
+    {
+      "name": "Badge 徽章",
+      "value": 70
+    },
+    {
+      "name": "Rate 评分",
+      "value": 75
+    },
+    {
+      "name": "Slider 滑块",
+      "value": 70
+    },
+    {
+      "name": "Picker 选择框",
+      "value": 40
+    },
+    {
+      "name": "Icon 图标",
+      "value": 48
+    }
+  ]
+}
